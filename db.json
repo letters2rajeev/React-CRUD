@@ -1,0 +1,22 @@
+{
+  "users": [
+    {
+      "id": "c0c9",
+      "firstName": "Aswathy",
+      "lastName": "Pillai",
+      "email": "aswathyrajeevpillai@gmail.com"
+    },
+    {
+      "id": "bc70",
+      "firstName": "Rajeev",
+      "lastName": "Pillai",
+      "email": "letters2rajeev@gmail.com"
+    },
+    {
+      "id": "3c21",
+      "firstName": "James",
+      "lastName": "Samuel",
+      "email": "james@gmail.com"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+.mytable {
+    width: 60%;
+    border: 1px solid #ccc;
+}
+.mytable tr td {
+    border: 1px solid #ccc;
+}
